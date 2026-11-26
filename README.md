@@ -16,6 +16,9 @@
 - **Scenario & Stress Testing:** Baseline, Moderate Stress, Severe Stress, and Custom shocks with simplified `ECL = PD × LGD × EAD`.
 - **Enterprise Application & BI:** FastAPI REST API with JWT + 6-role RBAC + Maker-Checker controls, 8-page Streamlit dashboard, and Power BI Star Schema / DAX assets.
 
+## Architecture
+![CreditWatch EWS Technical Stack & Architecture](diagrams/exports/creditwatch_stack.png)
+
 ## Quickstart (Windows PowerShell)
 ```powershell
 cd corporate-credit-risk-ews
