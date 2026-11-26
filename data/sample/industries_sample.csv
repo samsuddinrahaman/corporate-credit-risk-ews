@@ -1,0 +1,13 @@
+industry_id,industry_name,industry_subcategory,sector_cyclicality,industry_stress_score
+1,Infrastructure & Construction,EPC & Highways,High,68.0
+2,Steel & Metals,Integrated Steel,High,64.0
+3,Textiles & Apparel,Spinning & Weaving,Medium,58.0
+4,Pharmaceuticals,Formulations & API,Low,30.0
+5,IT & Software Services,Enterprise IT,Low,25.0
+6,Automotive & Components,OEM & Ancillaries,Medium,48.0
+7,Chemicals & Petrochemicals,Specialty Chemicals,Medium,52.0
+8,Power & Renewable Energy,Solar & Thermal,Medium,55.0
+9,FMCG & Retail,Consumer Staples,Low,32.0
+10,Real Estate & Commercial,Commercial Leasing,High,76.0
+11,Logistics & Warehousing,Supply Chain,Medium,46.0
+12,Telecom & Media,Digital Infrastructure,Medium,44.0

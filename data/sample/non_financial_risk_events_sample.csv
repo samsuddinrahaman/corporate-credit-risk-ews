@@ -1,0 +1,47 @@
+borrower_id,event_date,event_type,severity,description,is_synthetic
+BRW-00018,2026-02-08,Auditor Qualification,Critical,Synthetic event: Statutory auditor raised going-concern note.,True
+BRW-00059,2026-02-03,Management Change,Medium,Synthetic event: CFO resignation announced during quarter.,True
+BRW-00065,2026-02-25,Operational Disruption,Medium,Synthetic event: Temporary plant shutdown for maintenance.,True
+BRW-00071,2026-01-19,Adverse News,High,Synthetic event: Media report on delayed vendor payments.,True
+BRW-00084,2026-03-19,Collateral Deterioration,High,Synthetic event: Revaluation showed decline in pledged asset.,True
+BRW-00090,2026-01-20,Management Change,Medium,Synthetic event: CFO resignation announced during quarter.,True
+BRW-00092,2026-02-01,Adverse News,High,Synthetic event: Media report on delayed vendor payments.,True
+BRW-00125,2026-03-12,Operational Disruption,Medium,Synthetic event: Temporary plant shutdown for maintenance.,True
+BRW-00133,2026-01-08,Operational Disruption,Medium,Synthetic event: Temporary plant shutdown for maintenance.,True
+BRW-00149,2026-01-26,Collateral Deterioration,High,Synthetic event: Revaluation showed decline in pledged asset.,True
+BRW-00160,2026-01-05,Operational Disruption,Medium,Synthetic event: Temporary plant shutdown for maintenance.,True
+BRW-00187,2026-01-22,Industry Deterioration,Medium,Synthetic event: Sector margin compression reported.,True
+BRW-00203,2026-01-03,Management Change,Medium,Synthetic event: CFO resignation announced during quarter.,True
+BRW-00210,2026-01-23,Adverse News,High,Synthetic event: Media report on delayed vendor payments.,True
+BRW-00252,2026-03-12,Adverse News,High,Synthetic event: Media report on delayed vendor payments.,True
+BRW-00326,2026-03-27,Collateral Deterioration,High,Synthetic event: Revaluation showed decline in pledged asset.,True
+BRW-00368,2026-03-19,Collateral Deterioration,High,Synthetic event: Revaluation showed decline in pledged asset.,True
+BRW-00371,2026-01-27,Management Change,Medium,Synthetic event: CFO resignation announced during quarter.,True
+BRW-00382,2026-02-17,Adverse News,High,Synthetic event: Media report on delayed vendor payments.,True
+BRW-00416,2026-02-01,Industry Deterioration,Medium,Synthetic event: Sector margin compression reported.,True
+BRW-00482,2026-01-21,Management Change,Medium,Synthetic event: CFO resignation announced during quarter.,True
+BRW-00486,2026-03-16,Management Change,Medium,Synthetic event: CFO resignation announced during quarter.,True
+BRW-00488,2026-01-09,Management Change,Medium,Synthetic event: CFO resignation announced during quarter.,True
+BRW-00517,2026-01-16,Auditor Qualification,Critical,Synthetic event: Statutory auditor raised going-concern note.,True
+BRW-00538,2026-02-07,Operational Disruption,Medium,Synthetic event: Temporary plant shutdown for maintenance.,True
+BRW-00548,2026-01-15,Auditor Qualification,Critical,Synthetic event: Statutory auditor raised going-concern note.,True
+BRW-00561,2026-02-22,Collateral Deterioration,High,Synthetic event: Revaluation showed decline in pledged asset.,True
+BRW-00595,2026-02-19,Adverse News,High,Synthetic event: Media report on delayed vendor payments.,True
+BRW-00623,2026-01-20,Management Change,Medium,Synthetic event: CFO resignation announced during quarter.,True
+BRW-00640,2026-03-17,Operational Disruption,Medium,Synthetic event: Temporary plant shutdown for maintenance.,True
+BRW-00652,2026-02-26,Auditor Qualification,Critical,Synthetic event: Statutory auditor raised going-concern note.,True
+BRW-00677,2026-01-01,Operational Disruption,Medium,Synthetic event: Temporary plant shutdown for maintenance.,True
+BRW-00729,2026-02-23,Legal Dispute,High,Synthetic event: Commercial arbitration initiated by supplier.,True
+BRW-00746,2026-02-14,Adverse News,High,Synthetic event: Media report on delayed vendor payments.,True
+BRW-00764,2026-02-05,Collateral Deterioration,High,Synthetic event: Revaluation showed decline in pledged asset.,True
+BRW-00768,2026-01-17,Industry Deterioration,Medium,Synthetic event: Sector margin compression reported.,True
+BRW-00787,2026-01-10,Auditor Qualification,Critical,Synthetic event: Statutory auditor raised going-concern note.,True
+BRW-00802,2026-02-18,Management Change,Medium,Synthetic event: CFO resignation announced during quarter.,True
+BRW-00836,2026-01-20,Operational Disruption,Medium,Synthetic event: Temporary plant shutdown for maintenance.,True
+BRW-00849,2026-01-17,Management Change,Medium,Synthetic event: CFO resignation announced during quarter.,True
+BRW-00852,2026-02-02,Operational Disruption,Medium,Synthetic event: Temporary plant shutdown for maintenance.,True
+BRW-00864,2026-02-06,Operational Disruption,Medium,Synthetic event: Temporary plant shutdown for maintenance.,True
+BRW-00889,2026-01-12,Operational Disruption,Medium,Synthetic event: Temporary plant shutdown for maintenance.,True
+BRW-00893,2026-03-06,Industry Deterioration,Medium,Synthetic event: Sector margin compression reported.,True
+BRW-00945,2026-01-06,Adverse News,High,Synthetic event: Media report on delayed vendor payments.,True
+BRW-00971,2026-02-12,Collateral Deterioration,High,Synthetic event: Revaluation showed decline in pledged asset.,True

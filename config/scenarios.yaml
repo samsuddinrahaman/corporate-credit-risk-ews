@@ -1,0 +1,44 @@
+# Stress Testing & Scenario Analysis Presets
+# Simplified ECL = PD * LGD * EAD (Not an IFRS 9 / Ind AS 109 compliant impairment engine)
+
+scenarios:
+  baseline:
+    name: "Baseline"
+    description: "Current portfolio and macroeconomic conditions."
+    revenue_shock_pct: 0.0
+    interest_rate_shock_bps: 0
+    opex_shock_pct: 0.0
+    collateral_shock_pct: 0.0
+    cashflow_shock_pct: 0.0
+    industry_risk_addon: 0.0
+    dpd_shift_days: 0
+
+  moderate_stress:
+    name: "Moderate Stress"
+    description: "Illustrative 12% revenue contraction, +150 bps interest rate hike, +6% opex, -12% collateral."
+    revenue_shock_pct: -0.12
+    interest_rate_shock_bps: 150
+    opex_shock_pct: 0.06
+    collateral_shock_pct: -0.12
+    cashflow_shock_pct: -0.15
+    industry_risk_addon: 10.0
+    dpd_shift_days: 8
+
+  severe_stress:
+    name: "Severe Stress"
+    description: "Severe downturn: -25% revenue, +325 bps interest rate hike, +12% opex, -28% collateral."
+    revenue_shock_pct: -0.25
+    interest_rate_shock_bps: 325
+    opex_shock_pct: 0.12
+    collateral_shock_pct: -0.28
+    cashflow_shock_pct: -0.35
+    industry_risk_addon: 22.0
+    dpd_shift_days: 20
+
+# Illustrative LGD assumptions by collateral type
+lgd_assumptions:
+  secured_immovable_property: 0.35
+  secured_plant_machinery: 0.45
+  secured_current_assets: 0.50
+  secured_financial_collateral: 0.25
+  unsecured: 0.75

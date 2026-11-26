@@ -1,0 +1,15 @@
+geography_id,city,state,region
+1,Mumbai,Maharashtra,West
+2,Pune,Maharashtra,West
+3,Ahmedabad,Gujarat,West
+4,Surat,Gujarat,West
+5,New Delhi,Delhi NCR,North
+6,Gurugram,Haryana,North
+7,Noida,Uttar Pradesh,North
+8,Bengaluru,Karnataka,South
+9,Chennai,Tamil Nadu,South
+10,Hyderabad,Telangana,South
+11,Kolkata,West Bengal,East
+12,Bhubaneswar,Odisha,East
+13,Indore,Madhya Pradesh,Central
+14,Jaipur,Rajasthan,North

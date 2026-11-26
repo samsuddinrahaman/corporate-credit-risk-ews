@@ -1,0 +1,27 @@
+site_name: CreditWatch EWS Documentation
+site_description: Corporate Credit Risk & Early Warning System — Independent Portfolio Case Study
+theme:
+  name: material
+  palette:
+    primary: indigo
+    accent: blue
+
+nav:
+  - Home: index.md
+  - User Manual: user_guides/user_manual.md
+  - Technical & API:
+      - Installation & Deployment: technical/installation_and_deployment_guide.md
+      - REST API & RBAC Reference: technical/api_reference.md
+      - Solution & Data Architecture: architecture/solution_and_data_architecture.md
+  - Business Analysis:
+      - Project Charter: business_analysis/01_project_charter.md
+      - BRD: business_analysis/02_business_requirements_document.md
+      - FRD: business_analysis/03_functional_requirements_document.md
+      - NFR & SRS: business_analysis/04_nfr_and_srs.md
+      - Transformation, TOM & RCA: business_analysis/05_transformation_tom_gap_rca.md
+  - Governance & Regulatory:
+      - Regulatory Mapping Matrix: regulatory/regulatory_mapping_matrix.md
+      - Risk & Control Matrix: governance/risk_and_control_matrix.md
+  - Reference & Career:
+      - Glossary & References: references/glossary_and_references.md
+      - Career & Interview Pack: career/career_and_interview_pack.md

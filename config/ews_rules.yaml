@@ -1,0 +1,285 @@
+# Configurable Early Warning Signal (EWS) Rules Engine
+# Illustrative internal thresholds — separate from RBI SMA/NPA regulatory classifications.
+
+engine_version: "1.0.0"
+
+rules:
+  - rule_id: "EWS-001"
+    rule_name: "Increasing Days Past Due"
+    business_description: "Borrower max DPD exceeds 15 days in the latest monitoring cycle."
+    metric: "max_dpd"
+    operator: ">"
+    threshold: 15
+    severity: "High"
+    risk_category: "Repayment Performance"
+    recommended_action: "Contact Relationship Manager and verify cash flow collection schedule."
+    rule_owner: "Head of Credit Monitoring"
+    version: "1.0"
+    effective_date: "2026-04-01"
+    sla_hours: 48
+
+  - rule_id: "EWS-002"
+    rule_name: "Severe Delinquency Alert (30+ DPD)"
+    business_description: "Borrower max DPD exceeds 30 days, indicating potential SMA-1 trajectory."
+    metric: "max_dpd"
+    operator: ">"
+    threshold: 30
+    severity: "Critical"
+    risk_category: "Repayment Performance"
+    recommended_action: "Escalate to Credit Risk Manager and initiate restructuring/recovery review."
+    rule_owner: "Head of Credit Monitoring"
+    version: "1.0"
+    effective_date: "2026-04-01"
+    sla_hours: 24
+
+  - rule_id: "EWS-003"
+    rule_name: "Repeated Repayment Delays"
+    business_description: "3 or more delayed repayments observed over the last 6 months."
+    metric: "missed_repayment_count_6m"
+    operator: ">="
+    threshold: 3
+    severity: "High"
+    risk_category: "Repayment Performance"
+    recommended_action: "Review working capital cycle and escrow account inflows."
+    rule_owner: "Credit Risk Analytics Lead"
+    version: "1.0"
+    effective_date: "2026-04-01"
+    sla_hours: 48
+
+  - rule_id: "EWS-004"
+    rule_name: "Missed Instalment Shortfall"
+    business_description: "Actual repayment amount fell below 85% of scheduled repayment."
+    metric: "repayment_coverage_ratio"
+    operator: "<"
+    threshold: 0.85
+    severity: "High"
+    risk_category: "Repayment Performance"
+    recommended_action: "Verify partial payment reason and obtain revised payment commitment."
+    rule_owner: "Credit Operations Manager"
+    version: "1.0"
+    effective_date: "2026-04-01"
+    sla_hours: 48
+
+  - rule_id: "EWS-005"
+    rule_name: "Elevated Credit Utilisation"
+    business_description: "Revolving credit / working capital utilisation exceeds 90% of sanctioned limit."
+    metric: "credit_utilisation"
+    operator: ">"
+    threshold: 0.90
+    severity: "Medium"
+    risk_category: "Credit Utilisation"
+    recommended_action: "Assess liquidity buffer and check for limit overdrawals."
+    rule_owner: "Working Capital Risk Lead"
+    version: "1.0"
+    effective_date: "2026-04-01"
+    sla_hours: 72
+
+  - rule_id: "EWS-006"
+    rule_name: "Rapid Utilisation Spike"
+    business_description: "Quarter-over-quarter credit utilisation jumped by more than 15 percentage points."
+    metric: "utilisation_spike_qoq"
+    operator: ">"
+    threshold: 0.15
+    severity: "Medium"
+    risk_category: "Credit Utilisation"
+    recommended_action: "Investigate sudden working capital drawdowns with RM."
+    rule_owner: "Working Capital Risk Lead"
+    version: "1.0"
+    effective_date: "2026-04-01"
+    sla_hours: 72
+
+  - rule_id: "EWS-007"
+    rule_name: "Revenue Deterioration"
+    business_description: "Year-over-year quarterly revenue declined by more than 12%."
+    metric: "revenue_growth_yoy"
+    operator: "<"
+    threshold: -0.12
+    severity: "High"
+    risk_category: "Financial Health"
+    recommended_action: "Obtain management commentary on order book and demand contraction."
+    rule_owner: "Corporate Credit Lead"
+    version: "1.0"
+    effective_date: "2026-04-01"
+    sla_hours: 72
+
+  - rule_id: "EWS-008"
+    rule_name: "Declining EBITDA Margin"
+    business_description: "EBITDA margin compressed below 6%."
+    metric: "ebitda_margin"
+    operator: "<"
+    threshold: 0.06
+    severity: "Medium"
+    risk_category: "Profitability"
+    recommended_action: "Review input cost pressures and pricing power."
+    rule_owner: "Corporate Credit Lead"
+    version: "1.0"
+    effective_date: "2026-04-01"
+    sla_hours: 72
+
+  - rule_id: "EWS-009"
+    rule_name: "Net Loss / Negative Margin"
+    business_description: "Borrower reported negative net profit margin."
+    metric: "net_profit_margin"
+    operator: "<"
+    threshold: 0.0
+    severity: "High"
+    risk_category: "Profitability"
+    recommended_action: "Conduct deep-dive financial review and evaluate cash burn."
+    rule_owner: "Corporate Credit Lead"
+    version: "1.0"
+    effective_date: "2026-04-01"
+    sla_hours: 48
+
+  - rule_id: "EWS-010"
+    rule_name: "Deteriorating Liquidity (Current Ratio)"
+    business_description: "Current ratio fell below 1.05x, indicating tight short-term liquidity."
+    metric: "current_ratio"
+    operator: "<"
+    threshold: 1.05
+    severity: "High"
+    risk_category: "Liquidity"
+    recommended_action: "Review short-term maturing obligations and creditor ageing."
+    rule_owner: "Liquidity Risk Analyst"
+    version: "1.0"
+    effective_date: "2026-04-01"
+    sla_hours: 48
+
+  - rule_id: "EWS-011"
+    rule_name: "Increasing Leverage (Debt-to-Equity)"
+    business_description: "Debt-to-equity ratio exceeded 2.75x."
+    metric: "debt_to_equity"
+    operator: ">"
+    threshold: 2.75
+    severity: "High"
+    risk_category: "Leverage"
+    recommended_action: "Assess capital structure and restrict incremental debt."
+    rule_owner: "Corporate Credit Lead"
+    version: "1.0"
+    effective_date: "2026-04-01"
+    sla_hours: 72
+
+  - rule_id: "EWS-012"
+    rule_name: "Weakening Interest Coverage"
+    business_description: "Interest Coverage Ratio (EBIT / Interest) dropped below 1.25x."
+    metric: "interest_coverage_ratio"
+    operator: "<"
+    threshold: 1.25
+    severity: "High"
+    risk_category: "Leverage"
+    recommended_action: "Evaluate debt servicing buffer under rate sensitivity."
+    rule_owner: "Corporate Credit Lead"
+    version: "1.0"
+    effective_date: "2026-04-01"
+    sla_hours: 48
+
+  - rule_id: "EWS-013"
+    rule_name: "Declining DSCR"
+    business_description: "Debt Service Coverage Ratio fell below 1.10x."
+    metric: "dscr"
+    operator: "<"
+    threshold: 1.10
+    severity: "Critical"
+    risk_category: "Cash Flow"
+    recommended_action: "Escalate to Credit Risk Manager; review cash sweep and DSRA."
+    rule_owner: "Head of Credit Monitoring"
+    version: "1.0"
+    effective_date: "2026-04-01"
+    sla_hours: 24
+
+  - rule_id: "EWS-014"
+    rule_name: "Negative Operating Cash Flow"
+    business_description: "Operating cash flow turned negative in the latest reporting quarter."
+    metric: "operating_cash_flow"
+    operator: "<"
+    threshold: 0.0
+    severity: "High"
+    risk_category: "Cash Flow"
+    recommended_action: "Investigate working capital lockup or receivables stretch."
+    rule_owner: "Corporate Credit Lead"
+    version: "1.0"
+    effective_date: "2026-04-01"
+    sla_hours: 48
+
+  - rule_id: "EWS-015"
+    rule_name: "External Credit Rating Downgrade"
+    business_description: "External rating downgraded by 1 or more notches in recent period."
+    metric: "rating_downgrade_notches"
+    operator: ">="
+    threshold: 1
+    severity: "High"
+    risk_category: "Credit Rating"
+    recommended_action: "Review rating rationale and trigger internal rating re-validation."
+    rule_owner: "Credit Policy Team"
+    version: "1.0"
+    effective_date: "2026-04-01"
+    sla_hours: 48
+
+  - rule_id: "EWS-016"
+    rule_name: "Financial Covenant Breach"
+    business_description: "One or more facility financial covenants flagged as breached."
+    metric: "covenant_breach_flag"
+    operator: "=="
+    threshold: 1
+    severity: "Critical"
+    risk_category: "Covenant Compliance"
+    recommended_action: "Issue covenant breach notice and seek waiver/rectification plan."
+    rule_owner: "Credit Risk Manager"
+    version: "1.0"
+    effective_date: "2026-04-01"
+    sla_hours: 24
+
+  - rule_id: "EWS-017"
+    rule_name: "Collateral Value Deterioration"
+    business_description: "Loan-to-Value (LTV) ratio exceeded 85%, eroding collateral coverage."
+    metric: "ltv_ratio"
+    operator: ">"
+    threshold: 0.85
+    severity: "High"
+    risk_category: "Collateral Adequacy"
+    recommended_action: "Request fresh collateral valuation and top-up security."
+    rule_owner: "Collateral Management Lead"
+    version: "1.0"
+    effective_date: "2026-04-01"
+    sla_hours: 72
+
+  - rule_id: "EWS-018"
+    rule_name: "Delayed Financial Reporting"
+    business_description: "Quarterly financial statements delayed beyond stipulated submission window."
+    metric: "delayed_reporting_flag"
+    operator: "=="
+    threshold: 1
+    severity: "Medium"
+    risk_category: "Non-Financial Risk"
+    recommended_action: "Follow up with borrower CFO/RM for immediate statement submission."
+    rule_owner: "Credit Operations Manager"
+    version: "1.0"
+    effective_date: "2026-04-01"
+    sla_hours: 72
+
+  - rule_id: "EWS-019"
+    rule_name: "Material Non-Financial Risk Event"
+    business_description: "Auditor qualification, legal dispute, or management instability flagged."
+    metric: "high_severity_nfr_count"
+    operator: ">="
+    threshold: 1
+    severity: "Critical"
+    risk_category: "Non-Financial Risk"
+    recommended_action: "Convene Risk Committee review and assess governance/legal impact."
+    rule_owner: "Head of Credit Monitoring"
+    version: "1.0"
+    effective_date: "2026-04-01"
+    sla_hours: 24
+
+  - rule_id: "EWS-020"
+    rule_name: "Adverse Industry Outlook"
+    business_description: "Borrower operates in an industry experiencing high sector stress."
+    metric: "industry_stress_score"
+    operator: ">="
+    threshold: 75.0
+    severity: "Medium"
+    risk_category: "Industry Risk"
+    recommended_action: "Review sector exposure cap and stress-test borrower margins."
+    rule_owner: "Portfolio Risk Lead"
+    version: "1.0"
+    effective_date: "2026-04-01"
+    sla_hours: 96

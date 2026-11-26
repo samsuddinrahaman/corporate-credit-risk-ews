@@ -1,0 +1,67 @@
+# Central Risk Scoring Weights and Thresholds (Model A — Explainable Rule-Based EWS)
+# All thresholds are illustrative internal bank thresholds, NOT regulatory asset classification rules.
+
+scoring_version: "1.0.0"
+effective_date: "2026-04-01"
+
+risk_categories:
+  - name: "Low"
+    min_score: 0.0
+    max_score: 25.0
+    color: "#1B7A43"
+    description: "Healthy financial profile and timely repayment performance"
+  - name: "Moderate"
+    min_score: 25.0001
+    max_score: 50.0
+    color: "#D97706"
+    description: "Watchlist monitoring required; minor financial or operational pressures"
+  - name: "High"
+    min_score: 50.0001
+    max_score: 75.0
+    color: "#EA580C"
+    description: "Elevated credit risk; active EWS investigation and mitigation required"
+  - name: "Critical"
+    min_score: 75.0001
+    max_score: 100.0
+    color: "#B91C1C"
+    description: "Severe distress indicators; immediate Credit Risk Manager escalation"
+
+# Weights sum to 1.00 (100%)
+component_weights:
+  repayment_performance: 0.20
+  liquidity: 0.12
+  leverage: 0.12
+  profitability: 0.10
+  cash_flow: 0.12
+  credit_utilisation: 0.08
+  covenant_compliance: 0.08
+  collateral_adequacy: 0.06
+  industry_risk: 0.06
+  non_financial_risk: 0.06
+
+# Component scoring thresholds (each sub-score normalized 0-100)
+thresholds:
+  dpd_critical: 60
+  dpd_high: 30
+  dpd_moderate: 10
+  current_ratio_healthy: 1.50
+  current_ratio_moderate: 1.15
+  current_ratio_critical: 0.90
+  debt_to_equity_healthy: 1.25
+  debt_to_equity_moderate: 2.25
+  debt_to_equity_critical: 3.50
+  dscr_healthy: 1.50
+  dscr_moderate: 1.15
+  dscr_critical: 0.90
+  icr_healthy: 2.50
+  icr_moderate: 1.50
+  icr_critical: 1.00
+  ebitda_margin_healthy: 0.16
+  ebitda_margin_moderate: 0.08
+  ebitda_margin_critical: 0.03
+  utilisation_healthy: 0.70
+  utilisation_moderate: 0.85
+  utilisation_critical: 0.95
+  ltv_healthy: 0.65
+  ltv_moderate: 0.80
+  ltv_critical: 0.95

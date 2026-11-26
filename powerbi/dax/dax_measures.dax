@@ -1,0 +1,79 @@
+// CreditWatch EWS — DAX Measure Library
+// Currency: INR (₹) | Illustrative Portfolio Analytics
+
+Total Sanctioned Exposure (INR) =
+SUM('Fact_Facilities'[sanctioned_amount_inr])
+
+Total Outstanding Exposure (INR) =
+SUM('Fact_Facilities'[outstanding_principal_inr])
+
+Total Outstanding Exposure (INR Cr) =
+DIVIDE([Total Outstanding Exposure (INR)], 10000000, 0)
+
+Borrower Count =
+DISTINCTCOUNT('Dim_Borrowers'[borrower_id])
+
+High Risk Borrower Count =
+CALCULATE(
+    DISTINCTCOUNT('Fact_Risk_Scores'[borrower_id]),
+    'Fact_Risk_Scores'[risk_category] IN {"High", "Critical"}
+)
+
+High Risk Exposure (INR Cr) =
+DIVIDE(
+    CALCULATE(
+        [Total Outstanding Exposure (INR)],
+        'Fact_Risk_Scores'[risk_category] IN {"High", "Critical"}
+    ),
+    10000000,
+    0
+)
+
+Portfolio at Risk % =
+DIVIDE(
+    [High Risk Exposure (INR Cr)],
+    [Total Outstanding Exposure (INR Cr)],
+    0
+)
+
+Open Alerts Count =
+CALCULATE(
+    COUNTROWS('Fact_Alerts'),
+    NOT('Fact_Alerts'[status] IN {"Resolved", "Closed"})
+)
+
+Average Days Past Due =
+AVERAGE('Fact_Facilities'[days_past_due])
+
+Alert SLA Breach Rate % =
+DIVIDE(
+    CALCULATE(COUNTROWS('Fact_Alerts'), 'Fact_Alerts'[sla_breached] = TRUE()),
+    COUNTROWS('Fact_Alerts'),
+    0
+)
+
+Illustrative ECL (INR Cr) =
+DIVIDE(
+    SUMX(
+        'Dim_Borrowers',
+        RELATED('Fact_Model_Predictions'[predicted_pd_12m]) * 0.45 *
+        CALCULATE(SUM('Fact_Facilities'[outstanding_principal_inr]))
+    ),
+    10000000,
+    0
+)
+
+MoM Risk Score Movement =
+VAR CurrentScore = AVERAGE('Fact_Risk_Scores'[composite_score])
+VAR PriorScore =
+    CALCULATE(
+        AVERAGE('Fact_Risk_Scores'[composite_score]),
+        DATEADD('Dim_Date'[Date], -1, MONTH)
+    )
+RETURN CurrentScore - PriorScore
+
+Risk Category Migration Count =
+CALCULATE(
+    COUNTROWS('Fact_Scenario_Results'),
+    'Fact_Scenario_Results'[baseline_category] <> 'Fact_Scenario_Results'[stressed_category]
+)

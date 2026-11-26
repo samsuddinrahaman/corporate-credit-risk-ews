@@ -1,0 +1,21 @@
+# Synthetic Data Generation Profiles (Deterministic Seed = 42)
+profiles:
+  dev:
+    description: "Fast development and CI testing profile"
+    num_borrowers: 1000
+    min_facilities_per_borrower: 1
+    max_facilities_per_borrower: 3
+    history_months: 36
+    financial_quarters: 12
+    random_seed: 42
+    anomaly_rate: 0.015
+
+  full:
+    description: "Full-scale enterprise simulation profile (10,000 borrowers, ~18,000+ facilities, 360,000+ monitoring rows)"
+    num_borrowers: 10000
+    min_facilities_per_borrower: 1
+    max_facilities_per_borrower: 3
+    history_months: 36
+    financial_quarters: 12
+    random_seed: 42
+    anomaly_rate: 0.015

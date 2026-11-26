@@ -1,0 +1,24 @@
+{
+  "name": "CreditWatch EWS Banking Theme",
+  "dataColors": [
+    "#0F172A",
+    "#1E3A8A",
+    "#3B82F6",
+    "#475569",
+    "#16A34A",
+    "#D97706",
+    "#EA580C",
+    "#DC2626"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#0F172A",
+  "tableAccent": "#1E3A8A",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{"color": {"solid": {"color": "#FFFFFF"}}}],
+        "border": [{"show": true, "color": {"solid": {"color": "#E2E8F0"}}, "radius": 6}]
+      }
+    }
+  }
+}

@@ -1,0 +1,201 @@
+borrower_id,company_name,industry_id,geography_id,business_constitution,incorporation_year,annual_turnover_inr,employee_count,internal_credit_rating,external_credit_rating,relationship_manager_id,relationship_start_date,borrower_status,simulated_default_12m
+BRW-00001,Choudhury Solutions Pvt Ltd,2,11,Listed Corporate,2018,313100000.0,116,BBB,BBB+,RM-132,2019-07-04,Active,False
+BRW-00002,Kapoor and Sons Solutions Pvt Ltd,11,7,Listed Corporate,1994,4999500000.0,974,AA,AA-,RM-105,2016-11-02,Active,False
+BRW-00003,Chaudry Infra Pvt Ltd,11,12,Public Limited,2015,5447300000.0,2052,A+,A,RM-134,2010-05-13,Active,False
+BRW-00004,Balan Inc Solutions Pvt Ltd,6,1,Public Limited,1989,1257400000.0,304,AA-,A+,RM-104,2015-10-06,Active,False
+BRW-00005,Kaul PLC Solutions Pvt Ltd,6,2,Private Limited,2012,3538700000.0,1242,BBB+,BBB+,RM-105,2012-10-23,Active,False
+BRW-00006,Bala Solutions Pvt Ltd,6,12,Limited Liability Partnership,1983,2216800000.0,271,A+,AA-,RM-136,2019-10-18,Active,False
+BRW-00007,Sen PLC Enterprises Ltd,6,10,Private Limited,1980,1415100000.0,481,A,A,RM-129,2015-11-16,Active,False
+BRW-00008,Ahuja-Dutta Enterprises Ltd,1,11,Listed Corporate,1976,3701900000.0,977,A,A+,RM-144,2011-04-12,Active,False
+BRW-00009,Sami Infra Pvt Ltd,12,12,Public Limited,2004,2060600000.0,626,BBB+,BBB,RM-123,2019-12-18,Active,False
+BRW-00010,Kale LLC Industries Ltd,5,6,Limited Liability Partnership,2007,1285700000.0,350,AA,AA,RM-132,2010-11-14,Active,False
+BRW-00011,Chanda Group Infra Pvt Ltd,12,3,Listed Corporate,2003,1238500000.0,296,AA-,AA,RM-143,2009-05-04,Active,False
+BRW-00012,Parmer LLC Infra Pvt Ltd,5,14,Public Limited,2010,5836500000.0,2081,AA,AA,RM-135,2014-09-08,Active,False
+BRW-00013,Lalla Infra Pvt Ltd,1,2,Limited Liability Partnership,2001,2680000000.0,477,A-,BBB+,RM-121,2020-01-21,Active,False
+BRW-00014,Dash Enterprises Ltd,6,11,Listed Corporate,1978,1461400000.0,375,A+,AA-,RM-135,2008-03-14,Active,False
+BRW-00015,Memon Enterprises Ltd,3,5,Public Limited,2016,1019200000.0,317,A+,AA-,RM-120,2013-08-16,Active,False
+BRW-00016,Boase Solutions Pvt Ltd,4,1,Public Limited,1996,3854100000.0,1086,BBB,BBB,RM-120,2022-02-16,Active,False
+BRW-00017,Buch-Kaul Enterprises Ltd,7,7,Public Limited,1975,1044900000.0,410,A+,A+,RM-101,2021-07-04,Active,False
+BRW-00018,Rai LLC Infra Pvt Ltd,4,8,Listed Corporate,2007,2333700000.0,871,BBB,BBB+,RM-115,2009-08-25,Watchlist,False
+BRW-00019,Patla-Gaba Infra Pvt Ltd,12,4,Public Limited,2011,865500000.0,194,BBB+,BBB+,RM-109,2022-08-08,Active,False
+BRW-00020,Pant-Kadakia Industries Ltd,8,8,Public Limited,1994,1203600000.0,538,A,A+,RM-107,2021-02-21,Active,False
+BRW-00021,Loke Infra Pvt Ltd,11,13,Public Limited,2004,2208400000.0,537,A,A,RM-139,2009-09-21,Active,False
+BRW-00022,Konda Industries Ltd,5,4,Limited Liability Partnership,1981,8551700000.0,1532,BBB+,A-,RM-117,2016-09-24,Active,False
+BRW-00023,Madan-Kanda Corp Ltd,1,3,Public Limited,1981,1804400000.0,224,BBB+,A-,RM-108,2011-04-04,Active,False
+BRW-00024,Nair Solutions Pvt Ltd,1,10,Public Limited,1983,605300000.0,233,BB+,BB,RM-102,2018-02-20,Watchlist,False
+BRW-00025,Mutti Group Enterprises Ltd,10,2,Public Limited,2018,2942100000.0,631,BBB+,A-,RM-143,2021-06-01,Active,False
+BRW-00026,Bhatti-Kakar Industries Ltd,8,8,Private Limited,2018,2226100000.0,704,A+,A,RM-108,2021-09-22,Active,False
+BRW-00027,Murty Industries Ltd,6,7,Public Limited,2010,940500000.0,185,A-,A-,RM-115,2015-10-17,Active,False
+BRW-00028,Shanker-Dhar Infra Pvt Ltd,12,13,Private Limited,2004,4984400000.0,2025,AAA,AAA,RM-113,2014-07-07,Active,False
+BRW-00029,Dewan-Koshy Industries Ltd,4,4,Public Limited,2001,631500000.0,106,BBB+,BBB,RM-109,2020-04-09,Active,False
+BRW-00030,Yohannan Infra Pvt Ltd,12,3,Public Limited,1980,1607000000.0,204,AA,AA+,RM-132,2008-03-05,Active,False
+BRW-00031,Rastogi Infra Pvt Ltd,10,1,Limited Liability Partnership,1997,2487800000.0,1016,A+,A,RM-135,2020-07-02,Active,False
+BRW-00032,Upadhyay Group Enterprises Ltd,6,3,Public Limited,1977,2565300000.0,624,AAA,AAA,RM-141,2015-11-03,Active,False
+BRW-00033,Batta Inc Industries Ltd,2,12,Limited Liability Partnership,2015,4176700000.0,1851,A+,A,RM-115,2020-07-22,Active,False
+BRW-00034,Dutta Ltd Enterprises Ltd,8,9,Limited Liability Partnership,2013,2079500000.0,567,A,A-,RM-135,2013-09-18,Active,False
+BRW-00035,Bhatt-Rajan Enterprises Ltd,3,4,Public Limited,1991,8580100000.0,2067,A-,A,RM-133,2012-06-11,Active,False
+BRW-00036,Sidhu-Wadhwa Corp Ltd,3,10,Limited Liability Partnership,1989,8618500000.0,2557,A-,BBB+,RM-143,2020-06-18,Active,False
+BRW-00037,Apte-Contractor Infra Pvt Ltd,3,12,Private Limited,1984,4417000000.0,1542,A,A+,RM-123,2020-12-04,Active,False
+BRW-00038,Yadav Industries Ltd,12,9,Listed Corporate,1981,440400000.0,192,AA,AA,RM-108,2020-05-17,Active,False
+BRW-00039,Memon Group Infra Pvt Ltd,6,11,Private Limited,1979,606500000.0,196,A-,A,RM-108,2010-02-16,Active,False
+BRW-00040,Setty Inc Solutions Pvt Ltd,1,9,Listed Corporate,1997,2630900000.0,836,BB,B,RM-107,2021-11-04,Watchlist,False
+BRW-00041,Lall Enterprises Ltd,10,2,Private Limited,2005,1084300000.0,249,AA+,AA,RM-133,2021-10-21,Active,False
+BRW-00042,Cherian Industries Ltd,8,4,Private Limited,2017,2559700000.0,677,BBB+,A-,RM-133,2013-02-20,Active,False
+BRW-00043,Issac Enterprises Ltd,3,8,Listed Corporate,2019,1831500000.0,653,BBB+,BBB+,RM-138,2022-06-04,Active,False
+BRW-00044,Zacharia PLC Enterprises Ltd,4,12,Listed Corporate,1975,1200700000.0,324,A+,A+,RM-132,2020-06-08,Active,False
+BRW-00045,Naik Group Corp Ltd,12,7,Listed Corporate,1979,2324400000.0,1043,A-,A-,RM-102,2021-09-08,Active,False
+BRW-00046,Choudhury LLC Solutions Pvt Ltd,10,12,Listed Corporate,1979,2052900000.0,854,AA-,AA,RM-138,2008-03-07,Active,False
+BRW-00047,Khatri-Bhardwaj Corp Ltd,6,3,Limited Liability Partnership,1976,2897600000.0,352,A+,AA-,RM-107,2008-10-17,Active,False
+BRW-00048,Brar Inc Industries Ltd,12,12,Limited Liability Partnership,2016,3558400000.0,1333,BBB,BBB+,RM-138,2018-10-23,Watchlist,False
+BRW-00049,Sunder Enterprises Ltd,6,1,Listed Corporate,2003,6129200000.0,2457,A-,BBB+,RM-120,2010-10-20,Active,False
+BRW-00050,Dave Ltd Corp Ltd,1,3,Listed Corporate,1977,522500000.0,168,A-,A-,RM-101,2008-03-24,Active,False
+BRW-00051,Gandhi-Lanka Industries Ltd,6,10,Listed Corporate,1995,692200000.0,262,AA,AA-,RM-112,2017-11-16,Active,False
+BRW-00052,Sampath Enterprises Ltd,6,3,Public Limited,2004,4736600000.0,2038,AA+,AA+,RM-107,2010-06-14,Active,False
+BRW-00053,Iyer Industries Ltd,9,6,Private Limited,1988,2093800000.0,546,AAA,AA+,RM-135,2017-05-18,Active,False
+BRW-00054,Prakash Enterprises Ltd,12,6,Limited Liability Partnership,1976,663100000.0,171,A-,BBB+,RM-122,2015-02-07,Active,False
+BRW-00055,Dara-Kota Solutions Pvt Ltd,2,9,Listed Corporate,1989,2141700000.0,813,A+,A+,RM-116,2016-03-12,Active,False
+BRW-00056,Bhatt LLC Solutions Pvt Ltd,7,9,Private Limited,2016,1968400000.0,563,AAA,AA+,RM-133,2015-04-22,Active,False
+BRW-00057,Karpe PLC Industries Ltd,3,5,Limited Liability Partnership,2012,3299800000.0,456,BBB+,A-,RM-104,2012-07-10,Active,False
+BRW-00058,Amble Inc Industries Ltd,6,3,Listed Corporate,2013,302100000.0,73,AA,AA-,RM-132,2010-03-17,Active,False
+BRW-00059,Bhargava Corp Ltd,9,2,Public Limited,1988,2681100000.0,930,BB,BB+,RM-107,2018-10-11,Watchlist,False
+BRW-00060,Narayanan Inc Enterprises Ltd,12,9,Listed Corporate,1982,3307900000.0,1309,A+,A,RM-141,2022-12-16,Active,False
+BRW-00061,Khanna Enterprises Ltd,3,12,Public Limited,1978,1217200000.0,449,AA+,AA+,RM-102,2014-06-13,Active,False
+BRW-00062,Zacharia and Sons Industries Ltd,12,3,Private Limited,1988,442900000.0,124,BBB+,BBB,RM-144,2016-09-14,Active,False
+BRW-00063,Solanki Solutions Pvt Ltd,1,2,Public Limited,2005,1542700000.0,573,BBB-,BB+,RM-128,2008-09-10,Watchlist,False
+BRW-00064,Gupta-Chandra Enterprises Ltd,9,8,Listed Corporate,2013,2367000000.0,678,AA,AA+,RM-119,2021-04-16,Active,False
+BRW-00065,Sankar LLC Enterprises Ltd,2,12,Private Limited,1992,814600000.0,344,BBB,BBB-,RM-128,2017-05-05,Watchlist,False
+BRW-00066,Roy-Sibal Corp Ltd,1,5,Public Limited,1988,2969600000.0,942,AA-,AA-,RM-125,2008-05-08,Active,False
+BRW-00067,Bhagat Solutions Pvt Ltd,3,10,Limited Liability Partnership,2009,5573300000.0,2330,A+,A,RM-123,2018-04-27,Active,False
+BRW-00068,Nori-Chopra Solutions Pvt Ltd,8,11,Listed Corporate,1999,628700000.0,211,BBB+,BBB+,RM-119,2022-02-27,Active,False
+BRW-00069,Handa and Sons Infra Pvt Ltd,2,5,Public Limited,1976,409900000.0,154,AAA,AAA,RM-143,2015-11-27,Active,False
+BRW-00070,Sen Solutions Pvt Ltd,11,7,Private Limited,1999,5707800000.0,2195,BBB-,BBB,RM-112,2021-06-23,Watchlist,False
+BRW-00071,Mallick Group Industries Ltd,3,1,Limited Liability Partnership,2007,2240200000.0,840,BBB-,BBB-,RM-101,2020-09-20,Watchlist,True
+BRW-00072,Borra Group Solutions Pvt Ltd,5,12,Public Limited,1975,1219300000.0,353,AA-,AA,RM-112,2018-07-01,Active,False
+BRW-00073,Chaudhari Infra Pvt Ltd,10,6,Listed Corporate,1990,206700000.0,83,A-,A,RM-140,2012-09-16,Active,False
+BRW-00074,Chander and Sons Industries Ltd,6,6,Listed Corporate,1990,3053900000.0,1089,A,A-,RM-119,2020-07-27,Active,False
+BRW-00075,Ray Group Enterprises Ltd,8,5,Private Limited,1992,381800000.0,161,A,A+,RM-110,2015-05-04,Active,False
+BRW-00076,Kala-Rattan Industries Ltd,2,6,Limited Liability Partnership,2003,829200000.0,193,BBB,BBB,RM-120,2014-11-26,Active,False
+BRW-00077,Gala Group Corp Ltd,12,11,Listed Corporate,1989,390500000.0,164,BBB+,BBB+,RM-114,2015-12-21,Active,False
+BRW-00078,Ramakrishnan LLC Infra Pvt Ltd,3,9,Private Limited,1981,3846100000.0,1571,A+,A,RM-101,2012-01-16,Active,False
+BRW-00079,Mangal-Sampath Enterprises Ltd,4,12,Listed Corporate,2005,5592300000.0,2174,A+,A,RM-130,2021-04-22,Active,False
+BRW-00080,Sur Solutions Pvt Ltd,6,3,Limited Liability Partnership,1998,1236800000.0,325,AA,AA,RM-107,2008-12-26,Active,False
+BRW-00081,Kalla-Bhardwaj Industries Ltd,9,2,Public Limited,1998,795500000.0,177,A-,A-,RM-103,2008-11-04,Active,False
+BRW-00082,Bhat Infra Pvt Ltd,8,6,Public Limited,1992,2996700000.0,771,AA,AA,RM-107,2008-04-04,Active,False
+BRW-00083,Sood PLC Enterprises Ltd,5,13,Public Limited,1994,443800000.0,167,A+,AA-,RM-121,2020-07-08,Active,False
+BRW-00084,Dugar Solutions Pvt Ltd,3,5,Listed Corporate,1989,6752400000.0,2883,BB,B,RM-122,2008-06-13,Watchlist,False
+BRW-00085,Grewal Inc Industries Ltd,11,10,Private Limited,1975,2328300000.0,424,A+,AA-,RM-136,2008-02-03,Active,False
+BRW-00086,Bir Enterprises Ltd,9,9,Public Limited,1975,339900000.0,136,AA+,AAA,RM-124,2017-06-05,Active,False
+BRW-00087,Koshy PLC Corp Ltd,11,11,Limited Liability Partnership,2002,727100000.0,323,BBB+,A-,RM-104,2013-09-22,Active,False
+BRW-00088,Baral Infra Pvt Ltd,2,5,Listed Corporate,1989,3211300000.0,468,AA-,AA,RM-138,2008-09-10,Active,False
+BRW-00089,Virk Solutions Pvt Ltd,5,1,Limited Liability Partnership,1989,8592800000.0,3554,A,A-,RM-107,2016-03-04,Active,False
+BRW-00090,Murthy and Sons Enterprises Ltd,10,3,Public Limited,1975,561300000.0,70,BBB,BBB-,RM-125,2022-07-16,Watchlist,False
+BRW-00091,Randhawa-Deep Enterprises Ltd,5,2,Private Limited,1987,684300000.0,93,AA-,AA-,RM-120,2016-02-08,Active,False
+BRW-00092,Mital Enterprises Ltd,5,10,Limited Liability Partnership,2014,4702700000.0,957,BBB,BBB+,RM-128,2017-03-15,Watchlist,True
+BRW-00093,Andra Group Enterprises Ltd,7,6,Listed Corporate,2019,1609300000.0,415,AA-,A+,RM-141,2015-12-01,Active,False
+BRW-00094,Chaudhry Industries Ltd,1,12,Listed Corporate,1992,2399200000.0,828,A+,A,RM-121,2010-05-26,Active,False
+BRW-00095,Toor LLC Corp Ltd,4,3,Public Limited,1996,637000000.0,230,AAA,AA+,RM-129,2021-08-11,Active,False
+BRW-00096,Palla Inc Solutions Pvt Ltd,5,8,Public Limited,1979,7390000000.0,3091,AAA,AAA,RM-131,2020-11-22,Active,False
+BRW-00097,Pingle LLC Industries Ltd,7,2,Limited Liability Partnership,1991,10068200000.0,3598,AA+,AA+,RM-141,2021-08-11,Active,False
+BRW-00098,Sarma PLC Enterprises Ltd,8,5,Listed Corporate,2017,4335900000.0,1189,AAA,AAA,RM-103,2010-05-11,Active,False
+BRW-00099,Mittal Solutions Pvt Ltd,5,6,Private Limited,2017,317100000.0,63,AA-,AA,RM-109,2009-06-21,Active,False
+BRW-00100,Mistry Industries Ltd,8,13,Private Limited,1996,1256800000.0,258,A-,BBB+,RM-106,2008-01-14,Active,False
+BRW-00101,D’Alia-Chhabra Industries Ltd,2,14,Private Limited,1988,1792700000.0,667,A,A-,RM-114,2021-10-25,Active,False
+BRW-00102,Dugal Industries Ltd,2,14,Limited Liability Partnership,1988,2351000000.0,711,BBB,BBB,RM-119,2009-10-23,Active,False
+BRW-00103,Kade Infra Pvt Ltd,9,9,Private Limited,2013,1369200000.0,428,A,A+,RM-124,2019-09-08,Active,False
+BRW-00104,Lalla Solutions Pvt Ltd,11,6,Listed Corporate,2017,7570600000.0,1209,AA-,AA,RM-111,2021-09-03,Active,False
+BRW-00105,Behl-Chanda Enterprises Ltd,5,4,Private Limited,1986,2988700000.0,1059,A-,A-,RM-106,2020-07-24,Active,False
+BRW-00106,Sampath Infra Pvt Ltd,9,5,Private Limited,2017,1361700000.0,562,AA,AA+,RM-101,2019-04-14,Active,False
+BRW-00107,Nath and Sons Enterprises Ltd,4,7,Public Limited,1980,1940600000.0,842,A+,A,RM-104,2015-11-26,Active,False
+BRW-00108,Lala Infra Pvt Ltd,2,3,Public Limited,1980,4225300000.0,1785,AA-,AA,RM-101,2012-11-17,Active,False
+BRW-00109,Sane Industries Ltd,1,7,Private Limited,2011,129700000.0,47,A+,A+,RM-117,2015-11-05,Active,False
+BRW-00110,Dixit PLC Infra Pvt Ltd,10,13,Listed Corporate,2003,1172600000.0,431,BBB,BBB-,RM-129,2019-10-06,Watchlist,True
+BRW-00111,Pingle PLC Industries Ltd,3,13,Public Limited,1987,530800000.0,74,BBB+,BBB,RM-118,2014-10-04,Active,False
+BRW-00112,Divan Corp Ltd,6,3,Public Limited,2007,737200000.0,200,A,A+,RM-114,2017-08-17,Active,False
+BRW-00113,Morar LLC Industries Ltd,1,7,Limited Liability Partnership,2013,3514400000.0,468,A+,A+,RM-144,2014-04-25,Active,False
+BRW-00114,Parmar and Sons Solutions Pvt Ltd,9,11,Public Limited,2017,3968300000.0,955,AA,AA-,RM-133,2019-05-11,Active,False
+BRW-00115,Krish Corp Ltd,11,8,Private Limited,2004,3804600000.0,886,AA,AA-,RM-131,2014-06-12,Active,False
+BRW-00116,Ray Solutions Pvt Ltd,4,2,Public Limited,1975,3580300000.0,815,AA-,AA,RM-136,2010-02-22,Active,False
+BRW-00117,Goel Group Industries Ltd,12,13,Limited Liability Partnership,1981,1416700000.0,302,BBB+,A-,RM-113,2018-11-25,Active,False
+BRW-00118,Gola Ltd Corp Ltd,9,3,Listed Corporate,1986,254800000.0,83,AA,AA-,RM-103,2012-09-27,Active,False
+BRW-00119,Sabharwal-Kothari Enterprises Ltd,7,6,Limited Liability Partnership,2002,1810500000.0,482,A-,A-,RM-108,2022-11-24,Active,False
+BRW-00120,Dutta-Chokshi Solutions Pvt Ltd,4,5,Limited Liability Partnership,1985,912800000.0,384,AA+,AA+,RM-142,2021-04-23,Active,False
+BRW-00121,Barad-Singhal Solutions Pvt Ltd,12,14,Listed Corporate,1995,16369900000.0,3262,BBB+,A-,RM-127,2017-08-08,Active,False
+BRW-00122,Iyengar Group Infra Pvt Ltd,4,4,Public Limited,2013,1202000000.0,210,AA,AA+,RM-117,2008-01-10,Active,False
+BRW-00123,Mody-Kari Solutions Pvt Ltd,6,12,Private Limited,1992,664800000.0,298,AAA,AA+,RM-113,2010-12-05,Active,False
+BRW-00124,Bajwa Ltd Corp Ltd,1,6,Limited Liability Partnership,1981,2257400000.0,859,AAA,AAA,RM-111,2012-06-24,Active,False
+BRW-00125,Rastogi LLC Industries Ltd,3,10,Listed Corporate,1999,1413100000.0,403,BBB,BBB,RM-113,2018-10-18,Watchlist,False
+BRW-00126,Boase-Mallick Solutions Pvt Ltd,1,14,Public Limited,1989,4354100000.0,1185,AA,AA-,RM-108,2014-03-02,Active,False
+BRW-00127,Upadhyay-Ratta Corp Ltd,5,10,Limited Liability Partnership,1993,886600000.0,200,A-,BBB+,RM-111,2019-09-22,Active,False
+BRW-00128,Yadav Corp Ltd,3,7,Public Limited,1981,5028600000.0,1489,A,A,RM-113,2009-07-02,Active,False
+BRW-00129,Lal and Sons Industries Ltd,3,1,Listed Corporate,2012,1421500000.0,249,BBB+,A-,RM-102,2010-01-24,Active,False
+BRW-00130,Lanka Industries Ltd,4,12,Listed Corporate,2008,1562700000.0,320,A+,AA-,RM-115,2019-03-14,Active,False
+BRW-00131,Saraf Infra Pvt Ltd,7,11,Listed Corporate,2008,1111800000.0,177,AAA,AAA,RM-134,2009-05-05,Active,False
+BRW-00132,Vaidya-D’Alia Corp Ltd,2,3,Limited Liability Partnership,2004,2316900000.0,621,AA,AA-,RM-141,2013-03-24,Active,False
+BRW-00133,Gupta-Kumar Infra Pvt Ltd,12,14,Limited Liability Partnership,1988,1307200000.0,473,BB,BB,RM-101,2016-09-15,Watchlist,True
+BRW-00134,Sarin Inc Industries Ltd,5,12,Public Limited,1996,644400000.0,132,AAA,AAA,RM-113,2014-04-21,Active,False
+BRW-00135,Yohannan Infra Pvt Ltd,2,12,Private Limited,1989,2639400000.0,808,BBB+,BBB,RM-129,2018-11-02,Active,False
+BRW-00136,Boase-Narayanan Solutions Pvt Ltd,5,1,Limited Liability Partnership,2015,3147200000.0,865,BBB+,BBB,RM-137,2015-11-26,Active,False
+BRW-00137,Murthy Industries Ltd,6,1,Private Limited,1984,787400000.0,120,AAA,AAA,RM-119,2011-02-12,Active,False
+BRW-00138,More Infra Pvt Ltd,7,3,Private Limited,1977,954800000.0,227,A,A+,RM-116,2011-12-17,Active,False
+BRW-00139,Merchant-Datta Industries Ltd,6,3,Private Limited,1980,524500000.0,170,A,A-,RM-118,2009-03-24,Active,False
+BRW-00140,Salvi Ltd Corp Ltd,12,11,Private Limited,1993,805800000.0,182,AA+,AAA,RM-121,2022-02-16,Active,False
+BRW-00141,Ghosh-Mitra Enterprises Ltd,11,12,Limited Liability Partnership,1992,1959500000.0,613,A-,A,RM-121,2009-08-09,Active,False
+BRW-00142,Acharya-Modi Enterprises Ltd,3,3,Listed Corporate,1993,8248700000.0,2164,AA+,AAA,RM-136,2017-05-26,Active,False
+BRW-00143,Kade-Sani Enterprises Ltd,10,14,Public Limited,1995,7098900000.0,2395,A-,A,RM-116,2016-05-09,Active,False
+BRW-00144,Nagy Industries Ltd,12,5,Limited Liability Partnership,1992,4455900000.0,850,A+,AA-,RM-135,2016-10-21,Active,False
+BRW-00145,Kala-Vaidya Enterprises Ltd,7,4,Limited Liability Partnership,1977,3092700000.0,1336,BBB+,A-,RM-138,2013-02-25,Active,False
+BRW-00146,Gara-Chad Solutions Pvt Ltd,12,9,Private Limited,1976,2514700000.0,918,A+,A,RM-107,2020-03-14,Active,False
+BRW-00147,Varma-Nayak Infra Pvt Ltd,3,7,Limited Liability Partnership,1991,1775200000.0,544,A,A-,RM-103,2012-09-05,Active,False
+BRW-00148,Keer Ltd Corp Ltd,6,11,Limited Liability Partnership,2013,439000000.0,79,BB+,BBB-,RM-141,2016-12-24,Watchlist,False
+BRW-00149,Kar-Issac Enterprises Ltd,7,6,Listed Corporate,2019,1446100000.0,463,BB,BB,RM-141,2014-12-10,Watchlist,False
+BRW-00150,Bakshi Inc Corp Ltd,2,6,Listed Corporate,1988,2607500000.0,1065,BBB,BBB+,RM-103,2008-12-15,Watchlist,False
+BRW-00151,Soman PLC Solutions Pvt Ltd,7,7,Limited Liability Partnership,2002,1776800000.0,236,AA+,AA+,RM-126,2014-12-15,Active,False
+BRW-00152,Shah Group Infra Pvt Ltd,12,4,Listed Corporate,2017,689000000.0,174,A+,A+,RM-110,2020-05-27,Active,False
+BRW-00153,Hayer Solutions Pvt Ltd,3,2,Private Limited,1994,884000000.0,116,AA-,A+,RM-109,2016-05-27,Active,False
+BRW-00154,Kohli-Divan Infra Pvt Ltd,6,14,Public Limited,1977,1643100000.0,704,AA-,AA-,RM-134,2020-11-04,Active,False
+BRW-00155,Ahluwalia Enterprises Ltd,4,1,Limited Liability Partnership,2000,1148500000.0,288,AAA,AA+,RM-135,2014-12-02,Active,False
+BRW-00156,Goda Ltd Infra Pvt Ltd,3,14,Private Limited,1979,657400000.0,267,AA,AA,RM-106,2018-07-23,Active,False
+BRW-00157,Shetty Industries Ltd,2,14,Public Limited,1999,2516600000.0,753,A+,A+,RM-143,2021-03-27,Active,False
+BRW-00158,Shan and Sons Infra Pvt Ltd,6,10,Private Limited,1992,374500000.0,56,BB,B,RM-132,2009-07-22,Watchlist,False
+BRW-00159,Wali-Nadig Industries Ltd,9,7,Limited Liability Partnership,1984,2747900000.0,1214,A-,A,RM-137,2011-05-14,Active,False
+BRW-00160,Thaman-Sandhu Industries Ltd,8,14,Limited Liability Partnership,1977,1508600000.0,278,BBB,BBB,RM-107,2016-05-25,Watchlist,False
+BRW-00161,Sehgal Corp Ltd,4,8,Listed Corporate,2013,13485100000.0,5840,A+,A+,RM-106,2013-02-03,Active,False
+BRW-00162,Lad-Kota Infra Pvt Ltd,6,4,Private Limited,1999,1490800000.0,268,AA,AA-,RM-128,2012-03-18,Active,False
+BRW-00163,Malhotra Solutions Pvt Ltd,3,10,Listed Corporate,2017,3545900000.0,645,AA,AA-,RM-137,2009-08-14,Active,False
+BRW-00164,Khare Corp Ltd,7,8,Listed Corporate,1996,589900000.0,152,A,A+,RM-143,2009-09-17,Active,False
+BRW-00165,Mangal and Sons Corp Ltd,3,4,Public Limited,2015,7096700000.0,1965,A,A,RM-132,2008-10-23,Active,False
+BRW-00166,Nayak-Nagarajan Solutions Pvt Ltd,9,10,Limited Liability Partnership,2003,14360200000.0,3370,A,A,RM-120,2017-10-19,Active,False
+BRW-00167,Buch Corp Ltd,12,14,Private Limited,2008,1879600000.0,510,A-,A-,RM-124,2011-08-21,Active,False
+BRW-00168,Rajagopal Ltd Solutions Pvt Ltd,5,2,Listed Corporate,1987,1526800000.0,239,AA+,AAA,RM-105,2022-10-05,Active,False
+BRW-00169,Kala Inc Corp Ltd,4,3,Private Limited,2006,2439500000.0,433,AA,AA+,RM-134,2013-10-13,Active,False
+BRW-00170,Reddy-Narayanan Industries Ltd,10,3,Limited Liability Partnership,2006,1035100000.0,148,A,A,RM-119,2015-03-22,Active,False
+BRW-00171,Shukla Corp Ltd,7,11,Public Limited,1991,1033200000.0,184,AA-,AA-,RM-111,2015-05-11,Active,False
+BRW-00172,Salvi Group Infra Pvt Ltd,9,4,Private Limited,1994,1927000000.0,423,A+,AA-,RM-138,2013-11-07,Active,False
+BRW-00173,Bahri Solutions Pvt Ltd,7,11,Listed Corporate,2019,317800000.0,102,A-,A-,RM-120,2021-10-25,Active,False
+BRW-00174,Pandey LLC Industries Ltd,7,12,Public Limited,1997,265400000.0,67,AA,AA-,RM-120,2016-10-15,Active,False
+BRW-00175,Saini-Yohannan Solutions Pvt Ltd,8,12,Limited Liability Partnership,2019,397000000.0,162,AAA,AAA,RM-106,2021-02-09,Active,False
+BRW-00176,Kannan Corp Ltd,2,6,Limited Liability Partnership,2000,365000000.0,79,A,A,RM-110,2010-03-06,Active,False
+BRW-00177,Sarin-Sunder Corp Ltd,9,1,Listed Corporate,1983,1029700000.0,183,A,A+,RM-110,2020-12-08,Active,False
+BRW-00178,Ramachandran LLC Corp Ltd,12,13,Limited Liability Partnership,1987,777700000.0,340,A+,A,RM-125,2011-01-12,Active,False
+BRW-00179,Ravel Solutions Pvt Ltd,12,7,Listed Corporate,2012,1791700000.0,340,A+,A+,RM-130,2008-07-16,Active,False
+BRW-00180,Walla Inc Enterprises Ltd,5,14,Limited Liability Partnership,1979,2974300000.0,744,AA-,A+,RM-115,2019-02-11,Active,False
+BRW-00181,Bala-Chacko Enterprises Ltd,3,3,Listed Corporate,2003,509600000.0,177,BBB+,BBB+,RM-106,2022-02-12,Active,False
+BRW-00182,Sangha Solutions Pvt Ltd,8,6,Limited Liability Partnership,1979,1725300000.0,473,A+,A,RM-106,2011-03-06,Active,False
+BRW-00183,Bedi LLC Corp Ltd,5,7,Listed Corporate,1986,1283300000.0,270,AA,AA+,RM-106,2011-04-04,Active,False
+BRW-00184,Narang-Kakar Corp Ltd,1,14,Public Limited,1976,2426500000.0,420,A+,A+,RM-135,2017-06-22,Active,False
+BRW-00185,Narain-Nazareth Corp Ltd,2,3,Listed Corporate,1977,7585500000.0,3081,A+,AA-,RM-124,2012-02-17,Active,False
+BRW-00186,Mall-Sama Corp Ltd,7,11,Limited Liability Partnership,1994,370100000.0,151,A+,AA-,RM-109,2015-12-21,Active,False
+BRW-00187,Bumb-Singhal Infra Pvt Ltd,1,12,Listed Corporate,1997,1902100000.0,593,BB,B,RM-138,2013-10-22,Watchlist,True
+BRW-00188,Zacharia Inc Solutions Pvt Ltd,12,13,Limited Liability Partnership,1983,1465300000.0,560,AA+,AAA,RM-120,2022-01-20,Active,False
+BRW-00189,Kapur-Biswas Solutions Pvt Ltd,10,13,Private Limited,2019,9145700000.0,1380,AAA,AAA,RM-127,2014-08-24,Active,False
+BRW-00190,Baria Corp Ltd,2,4,Limited Liability Partnership,1988,2047100000.0,765,BBB+,BBB+,RM-110,2013-03-17,Active,False
+BRW-00191,Bahri PLC Infra Pvt Ltd,4,10,Public Limited,2000,720300000.0,204,A-,A-,RM-121,2008-06-10,Active,False
+BRW-00192,Khare and Sons Corp Ltd,10,13,Public Limited,2008,1120200000.0,229,A,A,RM-124,2020-03-21,Active,False
+BRW-00193,Contractor-Kamdar Solutions Pvt Ltd,9,13,Limited Liability Partnership,1985,15363200000.0,1981,BBB+,BBB+,RM-115,2022-06-20,Active,False
+BRW-00194,Kunda-Pillay Enterprises Ltd,2,9,Private Limited,2003,1205300000.0,224,BB,BB+,RM-101,2021-11-22,Watchlist,False
+BRW-00195,Contractor and Sons Corp Ltd,1,5,Listed Corporate,2016,2031500000.0,466,AA-,AA,RM-137,2010-04-06,Active,False
+BRW-00196,Chokshi-Bal Corp Ltd,2,2,Private Limited,1980,5000100000.0,1965,BBB-,BBB,RM-133,2016-02-21,Watchlist,True
+BRW-00197,Prashad-Ranganathan Enterprises Ltd,1,9,Public Limited,1995,495100000.0,115,A,A,RM-108,2015-01-05,Active,False
+BRW-00198,Issac Infra Pvt Ltd,6,12,Listed Corporate,1989,2859800000.0,990,A+,A,RM-129,2020-11-03,Active,False
+BRW-00199,Mitra Ltd Solutions Pvt Ltd,11,11,Private Limited,1988,1038500000.0,319,A-,A-,RM-111,2012-05-15,Active,False
+BRW-00200,Dara Industries Ltd,4,9,Listed Corporate,2005,628900000.0,217,AAA,AA+,RM-127,2009-10-13,Active,False

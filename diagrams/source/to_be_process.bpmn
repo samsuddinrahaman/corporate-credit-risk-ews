@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" id="Defs_TO_BE" targetNamespace="http://creditwatch.local/bpmn">
+  <bpmn:collaboration id="Collab_TOBE">
+    <bpmn:participant id="Part_Bank" name="CreditWatch EWS — TO-BE Automated Credit Monitoring" processRef="Proc_TOBE" />
+  </bpmn:collaboration>
+  <bpmn:process id="Proc_TOBE" isExecutable="false">
+    <bpmn:laneSet id="LaneSet_1">
+      <bpmn:lane id="Lane_System" name="Automated EWS Platform">
+        <bpmn:flowNodeRef>Start_Cycle</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Ingest</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Score</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Gw_Alert</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_Analyst" name="Risk Analyst">
+        <bpmn:flowNodeRef>Task_Investigate</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_CRM" name="Credit Risk Manager">
+        <bpmn:flowNodeRef>Task_Approve</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>End_Closed</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="Start_Cycle" name="Monthly / Daily Monitoring Trigger" />
+    <bpmn:serviceTask id="Task_Ingest" name="Ingest Financials &amp; Repayments + Run DQ" />
+    <bpmn:serviceTask id="Task_Score" name="Compute Model A Score, Model B PD &amp; 20 EWS Rules" />
+    <bpmn:exclusiveGateway id="Gw_Alert" name="Alert Triggered?" />
+    <bpmn:userTask id="Task_Investigate" name="Investigate Alert &amp; Add Notes" />
+    <bpmn:userTask id="Task_Approve" name="Review Escalation &amp; Resolve / Close" />
+    <bpmn:endEvent id="End_Closed" name="Audit Logged &amp; Case Closed" />
+    <bpmn:sequenceFlow id="f1" sourceRef="Start_Cycle" targetRef="Task_Ingest" />
+    <bpmn:sequenceFlow id="f2" sourceRef="Task_Ingest" targetRef="Task_Score" />
+    <bpmn:sequenceFlow id="f3" sourceRef="Task_Score" targetRef="Gw_Alert" />
+    <bpmn:sequenceFlow id="f4" sourceRef="Gw_Alert" targetRef="Task_Investigate" />
+    <bpmn:sequenceFlow id="f5" sourceRef="Task_Investigate" targetRef="Task_Approve" />
+    <bpmn:sequenceFlow id="f6" sourceRef="Task_Approve" targetRef="End_Closed" />
+  </bpmn:process>
+</bpmn:definitions>
